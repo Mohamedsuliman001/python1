@@ -1,0 +1,8 @@
+{
+  "name": "Python Mastery Quiz",
+  "description": "A comprehensive Python review application featuring 80 questions across various categories, designed for Software Engineering students.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
